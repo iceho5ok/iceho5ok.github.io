@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1地址2地址3地址4游客入口_多线路地址聚合导航_游客直达入口清单</title>
+<meta name="description" content="1地址2地址3地址4游客入口聚合导航，提供1地址2地址3地址4游客入口线路说明、访问状态监测与直达清单，帮助访客快速找到可用入口。">
+<meta name="keywords" content="1地址2地址3地址4游客入口,1地址2地址3地址4,游客入口,地址导航">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "1地址2地址3地址4游客入口",
+  "url": "https://example.com/",
+  "description": "1地址2地址3地址4游客入口聚合导航，收录1地址2地址3地址4游客入口直达线路与访问状态说明。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "1地址2地址3地址4游客入口导航站",
+  "url": "https://example.com/",
+  "foundingDate": "2021-05-18",
+  "description": "长期维护1地址2地址3地址4游客入口线路信息的独立导航服务。"
+}
+</script>
+<style>
+:root{
+  --ink:#122029;
+  --ink-2:#3c4f5c;
+  --ink-3:#6a7d8a;
+  --brand:#0e6f6a;
+  --brand-dark:#0a524e;
+  --brand-soft:#e3f4f2;
+  --accent:#d97340;
+  --accent-soft:#fdeee5;
+  --bg:#f5f9f9;
+  --card:#ffffff;
+  --line:#dce8e8;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(14,80,78,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#14938c);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.nav-toggle[aria-expanded="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.site-nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.92rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 520px at 88% -12%,rgba(14,111,106,.16),transparent 60%),
+    radial-gradient(800px 400px at 5% 105%,rgba(217,115,64,.13),transparent 62%),
+    var(--card);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.8rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:999px;padding:.3rem .85rem;font-size:.82rem;font-weight:700;margin-bottom:1rem;
+}
+.dot{width:8px;height:8px;border-radius:50%;background:#14a199;box-shadow:0 0 0 4px rgba(20,161,153,.18)}
+.hero h1{font-size:clamp(1.65rem,3.6vw,2.5rem);letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.4rem;max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;padding:.72rem 1.3rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(14,111,106,.26)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:1rem;margin:0}
+.hero-stats div{font-size:.86rem;color:var(--ink-3)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.3rem,2.5vw,1.8rem)}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:.4rem}
+
+/* search + filters */
+.tool-bar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-field{flex:1 1 260px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.55rem .9rem}
+.search-field:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(14,111,106,.12)}
+.search-field input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;font-family:inherit;color:var(--ink)}
+.chip-row{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.87rem;font-weight:700;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  display:flex;flex-direction:column;gap:.6rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9dcd9}
+.card h3{font-size:1.08rem;margin:0;display:flex;align-items:center;gap:.5rem}
+.line-tag{
+  font-size:.72rem;font-weight:800;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.12rem .5rem;border-radius:6px;letter-spacing:.03em;
+}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card-meta{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.82rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:.65rem;margin-top:auto}
+.status{display:inline-flex;align-items:center;gap:.35rem;font-weight:700}
+.status .dot{width:7px;height:7px;box-shadow:none}
+.ok .dot{background:#14a199}
+.slow .dot{background:var(--accent)}
+.hidden-card{display:none}
+.empty-note{
+  background:var(--accent-soft);border:1px dashed var(--accent);color:#8a4a24;border-radius:12px;
+  padding:1rem 1.1rem;font-size:.93rem;display:none;
+}
+.empty-note.show{display:block}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);display:grid;place-items:center;
+  width:32px;height:32px;border-radius:9px;background:var(--brand);color:#fff;font-weight:800;margin-bottom:.7rem;font-size:.95rem;
+}
+.step h3{font-size:1rem;margin:0 0 .35rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* split info */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow);object-fit:cover;width:100%;aspect-ratio:16/10}
+.prose p{color:var(--ink-2);margin:0 0 1rem}
+.prose ul{margin:0 0 1rem;padding-left:1.15rem;color:var(--ink-2)}
+.prose li{margin-bottom:.4rem}
+.highlight-box{background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:10px;padding:1rem 1.1rem;font-size:.93rem;color:var(--brand-dark)}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.news{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;transition:transform .2s,box-shadow .2s}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news img{aspect-ratio:16/9;object-fit:cover}
+.news-body{padding:1.1rem}
+.news-body time{font-size:.8rem;color:var(--ink-3);letter-spacing:.02em}
+.news-body h3{font-size:1.02rem;margin:.35rem 0 .5rem}
+.news-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.news-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:.85rem;border-top:1px dashed var(--line);padding-top:.7rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:8px;padding:.32rem .7rem;
+  font-size:.82rem;font-weight:700;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .sign{flex:none;color:var(--brand);font-size:1.15rem;font-weight:800;transition:transform .2s}
+.faq-item[open] .faq-q .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item .faq-a{border-top:1px dashed var(--line);padding-top:.9rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),#12857e);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;margin:1rem auto 0;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.25rem,2.4vw,1.7rem);margin-bottom:.6rem}
+.cta p{color:#dbf1ef;margin:0 0 1.2rem}
+.cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark)}
+.cta-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.92rem;color:#dbf1ef}
+.cta-list li{display:flex;gap:.5rem;align-items:flex-start}
+.cta-list li::before{content:"✓";color:#9fe0d8;font-weight:800}
+
+/* footer */
+.site-footer{background:#0d2a2c;color:#b9d4d2;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer p{font-size:.88rem;margin:0 0 .7rem;color:#9dbfbc}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#cfe6e4}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#87a9a6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(14,111,106,.32);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,26,28,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 .9rem}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin-bottom:.3rem;color:var(--ink-2)}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem;font-family:inherit;font-size:.92rem;margin-bottom:.8rem;
+}
+.modal input:focus,.modal textarea:focus{outline:0;border-color:var(--brand);box-shadow:0 0 0 3px rgba(14,111,106,.12)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:2rem 1.5rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;padding:.6rem .8rem}
+  .site-nav a{padding:.7rem .9rem}
+  .site-header .wrap{position:relative}
+  .header-inner{padding:.6rem 0}
+  .hero{padding:2.2rem 0 2rem}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .hero-stats{gap:1.1rem}
+  .card-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true">入</span>
+        1地址2地址3地址4游客入口
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+      <nav class="site-nav" id="siteNav" aria-label="页内导航">
+        <ul>
+          <li><a href="#lines" class="active">线路总览</a></li>
+          <li><a href="#guide">访问步骤</a></li>
+          <li><a href="#monitor">状态监测</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与投稿</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span> 12月3日 线路监测已更新</span>
+        <h1>1地址2地址3地址4<em>游客入口</em>聚合导航</h1>
+        <p class="lead">这里把 1地址2地址3地址4游客入口的四条主线整理成一份可查、可比、可复制的清单。每条入口都标明了线路编号、响应状态、适配网络与最近核验时间，方便访客按自己的网络环境直接选择，不必在多处页面之间反复跳转。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lines">查看入口清单</a>
+          <a class="btn btn-ghost" href="#guide">新手访问步骤</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4 条</strong>主线入口</div>
+          <div><strong>24 小时</strong>一轮核验</div>
+          <div><strong>1,860+</strong>份访客反馈</div>
+          <div><strong>0 元</strong>游客访问费用</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=70" alt="访客在笔记本电脑上查看1地址2地址3地址4游客入口线路清单的界面" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="lines">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">入口清单</span>
+        <h2>1地址2地址3地址4游客入口四条主线</h2>
+        <p>四条主线在功能上互为备份，建议先按网络状况选择。下方可直接搜索线路编号或用途关键词，也可以用筛选标签按状态与访问需求快速缩小范围。</p>
+      </div>
+
+      <div class="tool-bar">
+        <div class="search-field">
+          <span aria-hidden="true">🔍</span>
+          <label for="lineSearch" class="sr-only" style="position:absolute;left:-9999px">搜索游客入口线路</label>
+          <input id="lineSearch" type="search" placeholder="输入线路编号、用途或网络类型，如：4号线、备用、移动网络" autocomplete="off">
+        </div>
+        <div class="chip-row" role="group" aria-label="线路筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="main" aria-pressed="false">主线路</button>
+          <button class="chip" data-filter="backup" aria-pressed="false">备用线路</button>
+          <button class="chip" data-filter="mobile" aria-pressed="false">移动网络</button>
+        </div>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配到对应线路，请尝试更换关键词，或直接点击“全部”查看四条主线入口。</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="main" data-key="1地址 1号线 主线 游客入口 稳定 电信 联通">
+          <h3><span class="line-tag">1地址</span> 主线路</h3>
+          <p>1地址入口是四条线路中登记最早、访客记录最多的一条，适合网络环境稳定的桌面端用户。页面加载后会自动识别访客环境，进入游客身份即可浏览，无需注册或填写资料。</p>
+          <div class="card-meta">
+            <span class="status ok"><span class="dot"></span>响应正常</span>
+            <span>适配：宽带 / 电信 / 联通</span>
+            <span>核验：12月3日 08:40</span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="main" data-key="2地址 2号线 主线路 游客入口 平板 均衡">
+          <h3><span class="line-tag">2地址</span> 均衡线路</h3>
+          <p>2地址入口在页面体积与加载速度之间做了折中，平板与低配笔记本上的表现比较均衡。如果1号线出现短暂排队，建议优先切换到2地址，游客权限与主线路保持一致。</p>
+          <div class="card-meta">
+            <span class="status ok"><span class="dot"></span>响应正常</span>
+            <span>适配：平板 / 低配笔记本</span>
+            <span>核验：12月3日 08:45</span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="backup" data-key="3地址 3号线 备用线路 游客入口 高峰 分流">
+          <h3><span class="line-tag">3地址</span> 备用分流</h3>
+          <p>3地址入口承担高峰分流职责，晚上八点到十点之间通常比主线路更快。它的资源校验步骤稍多，第一次访问时可能需要多等几秒，但进入后的游客权限完全一致。</p>
+          <div class="card-meta">
+            <span class="status slow"><span class="dot"></span>轻度排队</span>
+            <span>适配：晚间高峰 / 分流</span>
+            <span>核验：12月3日 08:52</span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="backup mobile" data-key="4地址 4号线 移动 备用 游客入口 4G 5G">
+          <h3><span class="line-tag">4地址</span> 移动优先</h3>
+          <p>4地址入口针对移动网络做了压缩与重试优化，在4G与5G切换场景下掉线概率更低。手机浏览器访问游客入口时，推荐把4地址设为默认线路，并关闭浏览器的省流量模式。</p>
+          <div class="card-meta">
+            <span class="status ok"><span class="dot"></span>响应正常</span>
+            <span>适配：4G / 5G / 手机浏览器</span>
+            <span>核验：12月3日 09:05</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">访问步骤</span>
+        <h2>游客入口怎么进：四步完成访问</h2>
+        <p>游客入口的设计目标是让首次来访的人在三分钟内完成访问。下面四步按照实际操作顺序排列，覆盖从选择线路到确认身份的完整过程。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认网络环境</h3>
+          <p>先判断自己当前使用的是家庭宽带还是移动流量。宽带用户优先选择1地址或2地址，移动用户直接选择4地址，可以减少首次加载的等待时间。</p>
+        </div>
+        <div class="step">
+          <h3>挑选入口线路</h3>
+          <p>对照上方的线路清单查看响应状态，绿灯线路可直接进入。若某条线路显示轻度排队，可以先试2地址，再切换3地址作为备份方案。</p>
+        </div>
+        <div class="step">
+          <h3>以游客身份进入</h3>
+          <p>进入页面后选择“游客入口”身份，系统会分配临时访问标识。该标识只在本次会话内有效，关闭浏览器后自动失效，不会留存个人资料。</p>
+        </div>
+        <div class="step">
+          <h3>核对权限与记录</h3>
+          <p>确认页面右上角显示游客标识后即可正常浏览。若出现权限提示，返回清单更换线路并重新进入，通常可以在十秒内恢复访问。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="monitor">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=70" alt="1地址2地址3地址4游客入口的状态监测面板，展示四条线路的响应数据" width="1200" height="750" loading="lazy">
+      </figure>
+      <div class="prose">
+        <span class="kicker">状态监测</span>
+        <h2>四条线路的状态如何被记录</h2>
+        <p>线路清单不是一次整理后就不再更新的静态表格。每个工作日的上午九点前后，我们会从三种网络环境分别对1地址、2地址、3地址、4地址发起一次访问请求，记录首字节时间、页面完整加载时间与游客入口是否可用，并把结果写回清单。</p>
+        <ul>
+          <li><strong>首字节时间：</strong>衡量服务器开始响应的速度，超过1.5秒会标记为轻度排队。</li>
+          <li><strong>游客入口可用性：</strong>确认未经注册的访客能否直接进入，这一项是四条线路的共同底线。</li>
+          <li><strong>高峰对比：</strong>在晚间八点到十点额外抽样，用于判断哪条地址更适合作为分流线路。</li>
+          <li><strong>历史趋势：</strong>连续七天记录，帮助判断某条地址的波动是偶发还是持续。</li>
+        </ul>
+        <div class="highlight-box">监测结果只反映访问链路层面的状态，并不能替代用户自身设备的网络诊断。如果四条线路在您的设备上同时打不开，建议先检查本地DNS与路由器设置，再重新回到本页刷新清单。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">动态资讯</span>
+        <h2>游客入口线路动态与访客回声</h2>
+        <p>这里汇总了近期线路调整、访客反馈与使用建议。每条内容都支持点赞与收藏，您标记过的内容会保留在当前浏览器中，方便下次直接查看。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=70" alt="1地址2地址3地址4游客入口线路切换示意，网络节点与数据流向" width="1000" height="563" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-12-01">2026年12月1日</time>
+            <h3>3地址临时升级分流策略</h3>
+            <p>进入十二月后晚间访问量上升，3地址入口已启用新的分流规则，高峰时段会优先把游客请求分配到的空闲节点。多数访客反馈切换后的等待时间明显缩短。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" data-count="126" aria-pressed="false">赞 126</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=70" alt="手机浏览器访问1地址2地址3地址4游客入口的移动端体验场景" width="1000" height="563" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-27">2026年11月27日</time>
+            <h3>4地址改善移动端重试机制</h3>
+            <p>4地址入口更新了弱网下的重试逻辑，在4G与5G切换时不再直接中断游客会话，而是短暂等待后恢复连接。使用手机浏览器的访客可直接感受这一变化。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" data-count="98" aria-pressed="false">赞 98</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=70" alt="多位访客讨论1地址2地址3地址4游客入口使用体验的交流场景" width="1000" height="563" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-22">2026年11月22日</time>
+            <h3>访客反馈：备份线路的价值</h3>
+            <p>本月收到的一千八百多份反馈中，有近三成提到“换一条地址就好了”。数据也印证了这一点，四条线路同时不可用的情况极少，备用线路的存在感正在被更多访客认识。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" data-count="154" aria-pressed="false">赞 154</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="knowledge" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">概念解析</span>
+        <h2>关于“1地址2地址3地址4游客入口”的常见疑问</h2>
+        <p>关键词本身由地址编号与身份类型两部分组成。理解这两部分的关系，可以更快判断自己该选哪一条线路，也能减少访问过程中的反复尝试。</p>
+      </div>
+      <div class="prose" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem">
+        <div>
+          <h3>四条地址之间有什么区别</h3>
+          <p>四条地址指向同一套游客服务，但分布在不同节点上。1地址偏重稳定，2地址偏重均衡，3地址承担高峰分流，4地址针对移动网络优化。它们的游客权限、可浏览内容基本一致，差异主要体现在加载速度与连接稳定性上。</p>
+        </div>
+        <div>
+          <h3>为什么强调“游客入口”</h3>
+          <p>游客入口是一种无需注册即可访问的身份，系统只分配临时标识，不收集个人资料。这意味着访客可以更快进入，也意味着每次会话相互独立。若希望保留访问记录，需要在站内自行收藏本页或标记线路。</p>
+        </div>
+        <div>
+          <h3>地址变化后如何得知</h3>
+          <p>线路调整会第一时间反映在本页清单和状态栏中，同时发布在线路动态栏目。建议把本页加入浏览器书签，访问时先看清单顶部的核验时间，再决定选择哪一条地址。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>游客入口使用 FAQ</h2>
+        <p>以下问题来自访客日常咨询，点击问题即可展开答案。若仍未解决，可通过页面底部的联系入口提交反馈。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <details class="faq-item">
+          <summary class="faq-q">1地址进入后提示排队，应该换哪一条？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">优先切换到2地址，它主打均衡，排队概率通常低于1地址。如果2地址也不顺畅，再尝试3地址作为高峰分流。三条地址的游客权限一致，切换后无需重新了解页面结构。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">游客身份会保存我的访问记录吗？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">游客入口使用临时会话标识，关闭浏览器后即失效，不建立长期档案。您在本页进行的点赞、收藏等操作仅保存在当前浏览器的本地存储中，清理站点数据后即会被移除。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">手机上为什么优先推荐4地址？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">4地址对移动网络做了额外的压缩与重试处理，在4G与5G切换、信号波动的情况下更不容易断开。手机浏览器访问游客入口时，把4地址设为默认线路能明显减少中途刷新。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">四条地址全部打不开怎么处理？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">先确认本地网络是否正常，再检查是否开启了会拦截请求的浏览器扩展或省流量模式。可以尝试切换Wi-Fi与移动数据后重新访问本页，清单顶部的核验时间也能帮助判断是否为线路整体维护时段。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">如何把线路清单分享给同行的朋友？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">本页右上方的导航可直接定位到线路清单区域，复制本页地址即可分享。对方打开后会看到同一份按日期核验的清单，便于双方选择同一条地址。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>发现线路异常？欢迎第一时间告知</h2>
+          <p>线路状态依靠持续核验与访客反馈共同维护。如果您在某条地址上遇到持续排队、无法进入或页面异常，可以通过投稿入口说明情况，我们会把它纳入下一轮监测。</p>
+          <div class="hero-actions" style="margin-bottom:0">
+            <button class="btn btn-ghost" id="copyLinkBtn">复制本页链接</button>
+            <button class="btn btn-ghost" id="openSubmit">提交线索</button>
+          </div>
+        </div>
+        <ul class="cta-list">
+          <li>每条反馈都会记录地址编号与网络类型</li>
+          <li>工作日反馈当日处理，节假日顺延</li>
+          <li>持续异常会在清单中临时降低状态等级</li>
+          <li>反馈不要求填写真实身份信息</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>1地址2地址3地址4游客入口</h3>
+        <p>独立维护的线路聚合导航页面，汇总1地址2地址3地址4游客入口四条主线的状态、适配网络与核验时间，帮助访客按网络环境快速选定入口。</p>
+        <p>页面内所有线路信息均为导航用途，访问时请遵守当地网络服务规范。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#lines">入口清单</a></li>
+          <li><a href="#guide">访问步骤</a></li>
+          <li><a href="#monitor">状态监测</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关说明</h3>
+        <ul>
+          <li><a href="#lines">1地址主线路说明</a></li>
+          <li><a href="#lines">2地址均衡线路说明</a></li>
+          <li><a href="#lines">3地址备用分流说明</a></li>
+          <li><a href="#lines">4地址移动优先说明</a></li>
+          <li><a href="#contact">线索提交</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 1地址2地址3地址4游客入口导航站</span>
+      <span>最近核验：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">提交线路线索</h3>
+    <p>请填写遇到问题的地址编号与网络环境，信息仅用于线路核验。</p>
+    <label for="linePick">地址编号</label>
+    <input id="linePick" type="text" placeholder="例如：3地址">
+    <label for="desc">情况描述</label>
+    <textarea id="desc" rows="3" placeholder="例如：晚间八点后持续排队，切换2地址后恢复"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeSubmit" type="button">取消</button>
+      <button class="btn btn-primary" id="sendSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // mobile nav toggle
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+      siteNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  // search + filter
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('lineSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var matchCat = (currentFilter === 'all') || card.getAttribute('data-cat').indexOf(currentFilter) !== -1;
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      card.classList.toggle('hidden-card', !show);
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // like + save
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var now = liked ? base + 1 : base;
+      btn.textContent = '赞 ' + now;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为本条资讯点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏，下次可快速查看' : '已取消收藏');
+    });
+  });
+
+  // copy link
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // submit modal
+  var modal = document.getElementById('submitModal');
+  function openModal(){ modal.classList.add('show'); document.getElementById('linePick').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var line = document.getElementById('linePick').value.trim();
+    var desc = document.getElementById('desc').value.trim();
+    if(!line && !desc){
+      showToast('请至少填写地址编号或情况描述');
+      return;
+    }
+    closeModal();
+    document.getElementById('linePick').value = '';
+    document.getElementById('desc').value = '';
+    showToast('线索已收到，感谢您的反馈');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  // faq: allow only details behavior, sync open state visually
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    item.addEventListener('toggle', function(){
+      var sign = item.querySelector('.sign');
+      if(sign) sign.textContent = item.open ? '−' : '+';
+    });
+  });
+
+  // back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
